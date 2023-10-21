@@ -1,4 +1,2 @@
-# Welcome to the Bee wiki!!
 
-![gg.png](https://github.com/Hammad-Khan-aka-Ansar-Malik/Bee/assets/59333482/e077aa94-b272-434b-841d-011826f0516d)
-
+![ezgif-2-29176ef678](https://github.com/Hammad-Khan-aka-Ansar-Malik/Bee/assets/59333482/b21e3e7f-8a79-40a3-8465-e7b2b508d723)
