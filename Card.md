@@ -4,7 +4,7 @@
 </div>
 
 <link href = "style.css" rel= "stylesheet"/>
-<link rel ="stylesheet" href = "" />
+<link rel ="stylesheet" href = "https://github.com/Hammad-Khan-aka-Ansar-Malik/Bee/blob/main/style.css" />
 </head>
 <body>
 <div class="profile card">
